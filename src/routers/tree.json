@@ -1,0 +1,33 @@
+[
+  {
+    "path": "/home",
+    "name": "home",
+    "component": "/home/index",
+    "meta": {
+      "icon": "HomeFilled",
+      "title": "首页",
+      "isAffix": true
+    }
+  },
+  {
+    "path": "/menu-test",
+    "name": "menuTest",
+    "component": "/menu-test/index",
+    "redirect": "/menu-test/page",
+    "meta": {
+      "icon": "Menu",
+      "title": "侧边栏测试"
+    },
+    "children": [
+      {
+        "path": "/menu-test/page",
+        "name": "menuTestPage",
+        "component": "/menu-test/index",
+        "meta": {
+          "icon": "Document",
+          "title": "菜单测试页面"
+        }
+      }
+    ]
+  }
+]

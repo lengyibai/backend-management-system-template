@@ -1,0 +1,38 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--el-menu-bg-color);
+  border-right: var(--border-one);
+  transition: width 0.3s ease;
+
+  .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55px;
+    box-sizing: border-box;
+
+    .logo-img {
+      width: 28px;
+      object-fit: contain;
+    }
+
+    .logo-text {
+      margin-left: 6px;
+      color: var(--el-aside-logo-text-color);
+      font-size: 21.5px;
+      font-weight: bold;
+    }
+  }
+
+  .el-scrollbar {
+    height: calc(100% - 55px);
+  }
+
+  .el-menu {
+    overflow-x: hidden;
+    width: 100%;
+    border-right: none;
+  }
+}

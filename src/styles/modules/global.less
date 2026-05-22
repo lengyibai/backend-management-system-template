@@ -1,0 +1,59 @@
+/* 卡片阴影 */
+.global_card-shadow {
+  box-shadow: var(--custom-shadows-card);
+}
+
+/* 居中 */
+.global_flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 单行文字省略 */
+.global_text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 多行文字省略 */
+.global_text-ellipsis-multi {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* 文字自动换行 */
+.global_break-word {
+  overflow-wrap: break-word;
+  word-break: break-all;
+}
+
+/* 超级填充 */
+.global_fill-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  color: var(--text-color);
+}
+
+body::before {
+  display: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgb(21 128 61 / 18%);
+}

@@ -1,0 +1,36 @@
+@font-face {
+  font-family: "Newmo Sans";
+  src: url("/font/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Display";
+  src: url("/font/barlow.woff2") format("woff2");
+}
+
+html {
+  font-family: var(--font-family-base);
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 进度条 */
+#nprogress .bar {
+  background: var(--el-color-primary) !important;
+}
+
+#nprogress .spinner-icon {
+  border-top-color: var(--el-color-primary) !important;
+  border-left-color: var(--el-color-primary) !important;
+}
+
+#nprogress .peg {
+  box-shadow:
+    0 0 10px var(--el-color-primary),
+    0 0 5px var(--el-color-primary) !important;
+}
+
+input::placeholder {
+  color: var(--text-color-100) !important;
+}
