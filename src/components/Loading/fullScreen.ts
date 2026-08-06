@@ -6,11 +6,11 @@ let loadingInstance: ReturnType<typeof ElLoading.service>;
 let needLoadingRequestCount = 0;
 
 /** @description 开启全屏加载 */
-const startLoading = () => {
+const startLoading = (text = "加载中") => {
   loadingInstance = ElLoading.service({
     fullscreen: true,
     lock: true,
-    text: "Loading",
+    text,
     background: "rgba(0, 0, 0, 0.7)",
   });
 };
@@ -21,9 +21,9 @@ const endLoading = () => {
 };
 
 /** @description 显示全屏加载 */
-export const showFullScreenLoading = () => {
+export const showFullScreenLoading = (text = "加载中") => {
   if (needLoadingRequestCount === 0) {
-    startLoading();
+    startLoading(text);
   }
   needLoadingRequestCount++;
 };
